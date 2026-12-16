@@ -4,6 +4,7 @@ import { Servicios } from '../components/servicios/servicios';
 import { Acercade } from '../components/acercade/acercade';
 import { Notfound } from '../components/notfound/notfound';
 
+/** El orden importa */
 export const routes: Routes = [
     {path:'', component: Main},
     {path:'home', redirectTo: ''},
