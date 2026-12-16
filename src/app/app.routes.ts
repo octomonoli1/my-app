@@ -2,10 +2,12 @@ import { Routes } from '@angular/router';
 import { Main } from '../components/main/main';
 import { Servicios } from '../components/servicios/servicios';
 import { Acercade } from '../components/acercade/acercade';
+import { Notfound } from '../components/notfound/notfound';
 
 export const routes: Routes = [
     {path:'', component: Main},
+    {path:'home', redirectTo: ''},
     {path:'servicios', component: Servicios},
     {path:'acercade', component: Acercade},
-    {path:'**', redirectTo: ''},
+    {path:'**', component: Notfound},
 ];
