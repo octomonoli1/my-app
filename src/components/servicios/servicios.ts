@@ -25,4 +25,8 @@ export class Servicios implements OnInit{
     this.inicializaServicios();
   }
 
+  filtrarPares(): void{
+    this.lista_servicios = this.lista_servicios.filter(servicio => servicio.id%2 == 0);
+  }
+
 }

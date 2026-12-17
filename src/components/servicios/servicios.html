@@ -12,14 +12,21 @@
             </p>
         </div>
 
+        <button class="services-btn" (click)="filtrarPares()">Filtrar pares</button>
+        <button class="services-btn" (click)="inicializaServicios()">Mostrar todos</button>
+
         <div class="services-grid">
 
-        @for(servicio of lista_servicios; track servicio.id){
-            <article class="service-card">
-                <div class="service-icon">{{servicio.id}}</div>
-                <h2>{{servicio.nombre}}</h2>
-                <p>{{servicio.descripcion}}</p>
-            </article>
+        @if(lista_servicios.length == 0){
+            <p>Cargando servicios...</p>
+        }@else {
+            @for(servicio of lista_servicios; track servicio.id){
+                <article class="service-card">
+                    <div class="service-icon">{{servicio.id}}</div>
+                    <h2>{{servicio.nombre}}</h2>
+                    <p>{{servicio.descripcion}}</p>
+                </article>
+            }
         }
             
         </div>
