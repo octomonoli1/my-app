@@ -249,5 +249,10 @@
     "id": 50,
     "nombre": "Innovación tecnológica",
     "descripcion": "Identificamos nuevas oportunidades tecnológicas para impulsar el crecimiento de tu empresa."
+  },
+  {
+    "id": 51,
+    "nombre": "Desarrollo web",
+    "descripcion": "Diseñamos y desarrollamos páginas web modernas, rápidas y adaptadas a todos los dispositivos."
   }
 ]
