@@ -1,0 +1,253 @@
+
+[
+  {
+    "id": 1,
+    "nombre": "Asesoramiento",
+    "descripcion": "Te ayudamos a encontrar las mejores soluciones mediante una atención personalizada y profesional."
+  },
+  {
+    "id": 2,
+    "nombre": "Consultoría",
+    "descripcion": "Analizamos tus necesidades y te ofrecemos soluciones estratégicas adaptadas a los objetivos de tu negocio."
+  },
+  {
+    "id": 3,
+    "nombre": "Desarrollo web",
+    "descripcion": "Diseñamos y desarrollamos páginas web modernas, intuitivas y adaptadas a todos los dispositivos."
+  },
+  {
+    "id": 4,
+    "nombre": "Diseño gráfico",
+    "descripcion": "Creamos diseños visuales atractivos y profesionales que transmiten la identidad y los valores de tu marca."
+  },
+  {
+    "id": 5,
+    "nombre": "Marketing digital",
+    "descripcion": "Impulsamos tu presencia online mediante estrategias de marketing digital orientadas a captar nuevos clientes."
+  },
+  {
+    "id": 6,
+    "nombre": "Mantenimiento",
+    "descripcion": "Ofrecemos soporte técnico, actualizaciones y mantenimiento continuo para tus proyectos."
+  },
+  {
+    "id": 7,
+    "nombre": "Formación",
+    "descripcion": "Te proporcionamos formación personalizada para mejorar tus conocimientos y adquirir nuevas habilidades."
+  },
+  {
+    "id": 8,
+    "nombre": "Posicionamiento SEO",
+    "descripcion": "Mejoramos la visibilidad de tu página web en los motores de búsqueda."
+  },
+  {
+    "id": 9,
+    "nombre": "Gestión de redes sociales",
+    "descripcion": "Gestionamos tus perfiles sociales para mejorar la comunicación con tus clientes."
+  },
+  {
+    "id": 10,
+    "nombre": "Identidad corporativa",
+    "descripcion": "Desarrollamos una identidad visual coherente que representa la personalidad de tu empresa."
+  },
+  {
+    "id": 11,
+    "nombre": "Comercio electrónico",
+    "descripcion": "Creamos tiendas online para vender tus productos y servicios por Internet."
+  },
+  {
+    "id": 12,
+    "nombre": "Diseño UX/UI",
+    "descripcion": "Diseñamos experiencias digitales intuitivas, accesibles y fáciles de utilizar."
+  },
+  {
+    "id": 13,
+    "nombre": "Desarrollo de aplicaciones",
+    "descripcion": "Creamos aplicaciones personalizadas adaptadas a las necesidades de tu negocio."
+  },
+  {
+    "id": 14,
+    "nombre": "Aplicaciones móviles",
+    "descripcion": "Desarrollamos aplicaciones móviles para dispositivos Android e iOS."
+  },
+  {
+    "id": 15,
+    "nombre": "Administración de sistemas",
+    "descripcion": "Gestionamos y supervisamos tus sistemas informáticos para garantizar su funcionamiento."
+  },
+  {
+    "id": 16,
+    "nombre": "Ciberseguridad",
+    "descripcion": "Protegemos tus sistemas, aplicaciones y datos frente a posibles amenazas digitales."
+  },
+  {
+    "id": 17,
+    "nombre": "Copias de seguridad",
+    "descripcion": "Implementamos sistemas de respaldo para proteger la información de tu empresa."
+  },
+  {
+    "id": 18,
+    "nombre": "Recuperación de datos",
+    "descripcion": "Te ayudamos a recuperar información perdida o dañada de tus dispositivos."
+  },
+  {
+    "id": 19,
+    "nombre": "Instalación de software",
+    "descripcion": "Instalamos y configuramos las herramientas informáticas que necesitas."
+  },
+  {
+    "id": 20,
+    "nombre": "Reparación informática",
+    "descripcion": "Diagnosticamos y solucionamos problemas de hardware y software."
+  },
+  {
+    "id": 21,
+    "nombre": "Redes informáticas",
+    "descripcion": "Diseñamos, instalamos y mantenemos infraestructuras de redes informáticas."
+  },
+  {
+    "id": 22,
+    "nombre": "Servicios en la nube",
+    "descripcion": "Facilitamos la migración y gestión de tus recursos tecnológicos en la nube."
+  },
+  {
+    "id": 23,
+    "nombre": "Automatización de procesos",
+    "descripcion": "Optimizamos tareas repetitivas mediante soluciones de automatización."
+  },
+  {
+    "id": 24,
+    "nombre": "Inteligencia artificial",
+    "descripcion": "Integramos soluciones de inteligencia artificial para mejorar la productividad."
+  },
+  {
+    "id": 25,
+    "nombre": "Análisis de datos",
+    "descripcion": "Transformamos tus datos en información útil para tomar mejores decisiones."
+  },
+  {
+    "id": 26,
+    "nombre": "Bases de datos",
+    "descripcion": "Diseñamos, implementamos y optimizamos bases de datos para tus aplicaciones."
+  },
+  {
+    "id": 27,
+    "nombre": "Integración de sistemas",
+    "descripcion": "Conectamos diferentes plataformas y aplicaciones para mejorar su comunicación."
+  },
+  {
+    "id": 28,
+    "nombre": "Desarrollo de API",
+    "descripcion": "Creamos interfaces de programación para conectar aplicaciones y servicios."
+  },
+  {
+    "id": 29,
+    "nombre": "Auditoría tecnológica",
+    "descripcion": "Evaluamos tus recursos tecnológicos para detectar oportunidades de mejora."
+  },
+  {
+    "id": 30,
+    "nombre": "Optimización web",
+    "descripcion": "Mejoramos la velocidad, rendimiento y funcionamiento de tu página web."
+  },
+  {
+    "id": 31,
+    "nombre": "Creación de contenido",
+    "descripcion": "Elaboramos contenidos originales y de calidad para comunicar tu propuesta de valor."
+  },
+  {
+    "id": 32,
+    "nombre": "Fotografía profesional",
+    "descripcion": "Realizamos fotografías profesionales para empresas, productos y eventos."
+  },
+  {
+    "id": 33,
+    "nombre": "Producción audiovisual",
+    "descripcion": "Creamos vídeos corporativos y contenidos audiovisuales para tu marca."
+  },
+  {
+    "id": 34,
+    "nombre": "Edición de vídeo",
+    "descripcion": "Editamos y mejoramos tus vídeos para conseguir resultados profesionales."
+  },
+  {
+    "id": 35,
+    "nombre": "Publicidad online",
+    "descripcion": "Diseñamos campañas publicitarias digitales para llegar a tu público objetivo."
+  },
+  {
+    "id": 36,
+    "nombre": "Email marketing",
+    "descripcion": "Creamos campañas de correo electrónico para fidelizar y captar clientes."
+  },
+  {
+    "id": 37,
+    "nombre": "Diseño editorial",
+    "descripcion": "Diseñamos catálogos, revistas, folletos y documentos corporativos."
+  },
+  {
+    "id": 38,
+    "nombre": "Diseño de logotipos",
+    "descripcion": "Creamos logotipos originales que identifican y diferencian tu empresa."
+  },
+  {
+    "id": 39,
+    "nombre": "Gestión de proyectos",
+    "descripcion": "Planificamos y coordinamos proyectos para cumplir objetivos y plazos."
+  },
+  {
+    "id": 40,
+    "nombre": "Transformación digital",
+    "descripcion": "Acompañamos a tu empresa en la incorporación de nuevas tecnologías."
+  },
+  {
+    "id": 41,
+    "nombre": "Soporte técnico",
+    "descripcion": "Resolvemos incidencias técnicas y ofrecemos asistencia especializada."
+  },
+  {
+    "id": 42,
+    "nombre": "Consultoría empresarial",
+    "descripcion": "Analizamos tu organización y proponemos mejoras para optimizar su funcionamiento."
+  },
+  {
+    "id": 43,
+    "nombre": "Comercio y ventas",
+    "descripcion": "Desarrollamos estrategias para mejorar tus procesos comerciales y aumentar las ventas."
+  },
+  {
+    "id": 44,
+    "nombre": "Atención al cliente",
+    "descripcion": "Mejoramos la atención y comunicación con tus clientes mediante soluciones personalizadas."
+  },
+  {
+    "id": 45,
+    "nombre": "Posicionamiento de marca",
+    "descripcion": "Trabajamos para mejorar la percepción y reconocimiento de tu marca en el mercado."
+  },
+  {
+    "id": 46,
+    "nombre": "Diseño responsive",
+    "descripcion": "Adaptamos tus páginas web a diferentes tamaños de pantalla y dispositivos."
+  },
+  {
+    "id": 47,
+    "nombre": "Accesibilidad web",
+    "descripcion": "Mejoramos la accesibilidad de tus plataformas para facilitar su uso a todas las personas."
+  },
+  {
+    "id": 48,
+    "nombre": "Analítica web",
+    "descripcion": "Medimos el comportamiento de los usuarios para mejorar los resultados de tu página web."
+  },
+  {
+    "id": 49,
+    "nombre": "Migración de sistemas",
+    "descripcion": "Trasladamos tus aplicaciones y datos a nuevas plataformas de forma controlada."
+  },
+  {
+    "id": 50,
+    "nombre": "Innovación tecnológica",
+    "descripcion": "Identificamos nuevas oportunidades tecnológicas para impulsar el crecimiento de tu empresa."
+  }
+]
