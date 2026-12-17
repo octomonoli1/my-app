@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, OnInit } from '@angular/core';
 import { Servicio } from '../../model/servicio';
 
 @Component({
@@ -7,7 +7,7 @@ import { Servicio } from '../../model/servicio';
   styleUrl: './servicios.css',
   templateUrl: './servicios.html',
 })
-export class Servicios {
+export class Servicios implements OnInit{
   protected lista_servicios: Servicio[] = [];
 
   inicializaServicios(): void{
@@ -24,6 +24,10 @@ export class Servicios {
     this.lista_servicios.push(servicio4);
     this.lista_servicios.push(servicio5);
     this.lista_servicios.push(servicio6);
+  }
+
+  ngOnInit(): void {
+    this.inicializaServicios();
   }
 
 }

@@ -14,17 +14,14 @@
 
         <div class="services-grid">
 
-        <!-- FOR -->
+        @for(servicio of lista_servicios; track servicio.id){
             <article class="service-card">
-                <div class="service-icon">01</div>
-                <h2>Asesoramiento</h2>
-                <p>
-                    Te ayudamos a encontrar las mejores soluciones
-                    mediante una atención personalizada y profesional.
-                </p>
+                <div class="service-icon">{{servicio.id}}</div>
+                <h2>{{servicio.titulo}}</h2>
+                <p>{{servicio.descripcion}}</p>
             </article>
-        <!-- FIN FOR -->
-
+        }
+            
         </div>
 
         <div class="services-footer">
